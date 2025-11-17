@@ -1,0 +1,65 @@
+# Dart/Pub
+.packages
+.pub/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melios/
+generated_plugin_registrant.dart
+
+# Android
+android/app/debug
+android/app/profile
+android/app/release
+*.keystore
+
+# iOS
+ios/.generated/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/engine/
+
+# Xcode
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# macOS
+macos/Flutter/ephemeral/
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Web
+web/.dart_tool/
+web/build/
+
+# Linux
+linux/flutter/ephemeral/
+
+# Windows
+windows/flutter/ephemeral/
+
+# Others
+*.iml
+*.ipr
+*.iws
+.idea/
+*.log
+*.tmp
+
+# VS Code
+.vscode/
+
+# Firebase/Secrets
+firebase.json
+*.secret.*
+google-services.json
+ios/Runner/GoogleService-Info.plist
